@@ -13,7 +13,7 @@ try:
             print("錯誤：次數與組數必須大於零！")
         else:
             volume = weight * reps
-            total_volume = volume * sets
+            total_volume = volume + sets
             pounds = weight * 2.20462
 
             print(f"單組訓練量：{volume} 公斤")
